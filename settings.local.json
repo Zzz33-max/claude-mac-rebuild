@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "wechat-official-account": {
+      "command": "npx",
+      "args": [
+        "wechat-official-account-mcp",
+        "mcp",
+        "-a",
+        "wxce182b234e6d22fa",
+        "-s",
+        "ed05fa8f43e5e2cf442e475cbdaa7389"
+      ]
+    }
+  }
+}
